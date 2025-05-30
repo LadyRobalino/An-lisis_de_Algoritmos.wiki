@@ -367,11 +367,7 @@ asintótica se refiere.
 
 ![image](https://github.com/user-attachments/assets/35d84aa3-5d98-4065-9c74-ada3e95ba1ba)
 
-Ejemplo
-1. ¿Qué significa que el tiempo de ejecución de un
-algoritmo está “en el orden excto de f(n)?
-2. Demostrar que:
-• 𝑇 𝑛 = 5 ∗ 2 $ + 𝑛 % está en el orden exacto de 2 $
+
 
 
 
